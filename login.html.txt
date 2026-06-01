@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login IPTV</title>
+</head>
+<body>
+    <h2>Login IPTV</h2>
+    <form onsubmit="login(event)">
+        <input id="user" placeholder="Usuário" required><br><br>
+        <input id="pass" type="password" placeholder="Senha" required><br><br>
+        <button>Entrar</button>
+    </form>
+
+    <script>
+        function login(e) {
+            e.preventDefault();
+            if (user.value === "admin" && pass.value === "1234") {
+                window.location.href = "painel.html";
+            } else {
+                alert("Usuário ou senha incorretos");
+            }
+        }
+    </script>
+</body>
+</html>
